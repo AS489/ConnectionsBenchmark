@@ -6838,5 +6838,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-11-28",
+    "puzzle_id": 1261,
+    "groups": [
+      {
+        "name": "MILD OATHS",
+        "level": null,
+        "members": [
+          "BLAST",
+          "DARN",
+          "FUDGE",
+          "NUTS"
+        ]
+      },
+      {
+        "name": "EDGE",
+        "level": null,
+        "members": [
+          "BORDER",
+          "HEM",
+          "RIM",
+          "SKIRT"
+        ]
+      },
+      {
+        "name": "SYMBOLS ON A SLOT MACHINE",
+        "level": null,
+        "members": [
+          "BAR",
+          "BELL",
+          "CHERRY",
+          "SEVEN"
+        ]
+      },
+      {
+        "name": "SOUL ___",
+        "level": null,
+        "members": [
+          "FOOD",
+          "MATE",
+          "MUSIC",
+          "PATCH"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 0,
+        "mistakes_used": 4,
+        "invalid_responses": 0,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 0,
+        "mistakes_used": 3,
+        "invalid_responses": 10,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "MILD OATHS",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "EDGE",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "SYMBOLS ON A SLOT MACHINE",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "SOUL ___",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
