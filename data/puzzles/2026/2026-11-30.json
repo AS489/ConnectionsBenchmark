@@ -1,0 +1,47 @@
+{
+  "id": 1263,
+  "date": "2026-11-30",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "SELL",
+      "level": null,
+      "members": [
+        "HAWK",
+        "MOVE",
+        "PEDDLE",
+        "VEND"
+      ]
+    },
+    {
+      "name": "NEWSPAPER SECTIONS",
+      "level": null,
+      "members": [
+        "CITY",
+        "OPINION",
+        "SPORTS",
+        "STYLE"
+      ]
+    },
+    {
+      "name": "THEY HAVE EYE MASKS",
+      "level": null,
+      "members": [
+        "BANDIT",
+        "RACCOON",
+        "ROBIN",
+        "ZORRO"
+      ]
+    },
+    {
+      "name": "___ DIVE",
+      "level": null,
+      "members": [
+        "DUMPSTER",
+        "SCUBA",
+        "STAGE",
+        "SWAN"
+      ]
+    }
+  ]
+}
