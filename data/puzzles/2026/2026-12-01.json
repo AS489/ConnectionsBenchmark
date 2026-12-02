@@ -1,0 +1,47 @@
+{
+  "id": 1264,
+  "date": "2026-12-01",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "HOME ELECTRONICS",
+      "level": null,
+      "members": [
+        "DVR",
+        "PC",
+        "TABLET",
+        "TV"
+      ]
+    },
+    {
+      "name": "ROUND FLAT THINGS WITH A HOLE IN THE MIDDLE",
+      "level": null,
+      "members": [
+        "CD",
+        "LP",
+        "SEQUIN",
+        "WASHER"
+      ]
+    },
+    {
+      "name": "LETTERS THAT SOUND LIKE A WORD",
+      "level": null,
+      "members": [
+        "NME",
+        "NV",
+        "QT",
+        "XL"
+      ]
+    },
+    {
+      "name": "WORDS BEFORE \"TOWN\" IN U.S. GEOGRAPHIC NICKNAMES",
+      "level": null,
+      "members": [
+        "BEAN",
+        "CHI",
+        "MO",
+        "TINSEL"
+      ]
+    }
+  ]
+}
