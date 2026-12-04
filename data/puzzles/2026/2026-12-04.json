@@ -1,0 +1,47 @@
+{
+  "id": 1266,
+  "date": "2026-12-04",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "STINKY",
+      "level": null,
+      "members": [
+        "FOUL",
+        "FUNKY",
+        "RANK",
+        "RIPE"
+      ]
+    },
+    {
+      "name": "MOVIE LISTING INFO",
+      "level": null,
+      "members": [
+        "CAST",
+        "RATING",
+        "RUNTIME",
+        "SYNOPSIS"
+      ]
+    },
+    {
+      "name": "TAXONOMIC RANKS",
+      "level": null,
+      "members": [
+        "CLASS",
+        "FAMILY",
+        "KINGDOM",
+        "ORDER"
+      ]
+    },
+    {
+      "name": "HOMOPHONES OF SLANG FOR TOILET",
+      "level": null,
+      "members": [
+        "CANNES",
+        "JAWN",
+        "LIEU",
+        "THROWN"
+      ]
+    }
+  ]
+}
