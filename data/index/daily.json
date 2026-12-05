@@ -7129,5 +7129,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "puzzle_id": 1267,
+    "groups": [
+      {
+        "name": "ADD PROTECTIVE MATERIAL TO",
+        "level": null,
+        "members": [
+          "CUSHION",
+          "INSULATE",
+          "LINE",
+          "PAD"
+        ]
+      },
+      {
+        "name": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+        "level": null,
+        "members": [
+          "BUB",
+          "BUSTER",
+          "JACK",
+          "MAC"
+        ]
+      },
+      {
+        "name": "SPACESHIP FEATURES",
+        "level": null,
+        "members": [
+          "AIRLOCK",
+          "COCKPIT",
+          "POD",
+          "THRUSTER"
+        ]
+      },
+      {
+        "name": "WHAT \"MOBILE\" MIGHT REFER TO",
+        "level": null,
+        "members": [
+          "ALABAMA CITY",
+          "CALDER SCULPTURE",
+          "PHONE",
+          "PORTABLE"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 2,
+        "mistakes_used": 4,
+        "invalid_responses": 0,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 1,
+        "mistakes_used": 4,
+        "invalid_responses": 5,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "WAYS TO BRUSQUELY ADDRESS A STRANGER",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "WHAT \"MOBILE\" MIGHT REFER TO",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "ADD PROTECTIVE MATERIAL TO",
+        "solved_by": 1,
+        "solve_rate": 0.5,
+        "mean_solve_turn": 5.0,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "SPACESHIP FEATURES",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 1.0,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
