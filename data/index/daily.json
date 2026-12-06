@@ -7226,5 +7226,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "puzzle_id": 1268,
+    "groups": [
+      {
+        "name": "WRITTEN MESSAGE",
+        "level": null,
+        "members": [
+          "COMMUNICATION",
+          "DISPATCH",
+          "LETTER",
+          "MISSIVE"
+        ]
+      },
+      {
+        "name": "IDENTIFYING TRAIT",
+        "level": null,
+        "members": [
+          "CALLING CARD",
+          "HALLMARK",
+          "SIGNATURE",
+          "STAMP"
+        ]
+      },
+      {
+        "name": "PLACES TO GET THE TEA",
+        "level": null,
+        "members": [
+          "GRAPEVINE",
+          "TABLOID",
+          "TEAPOT",
+          "WATER COOLER"
+        ]
+      },
+      {
+        "name": "STREET ___",
+        "level": null,
+        "members": [
+          "ADDRESS",
+          "FIGHTER",
+          "LEGAL",
+          "SMARTS"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 0,
+        "mistakes_used": 4,
+        "invalid_responses": 0,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 0,
+        "mistakes_used": 4,
+        "invalid_responses": 3,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "WRITTEN MESSAGE",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "IDENTIFYING TRAIT",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "PLACES TO GET THE TEA",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "STREET ___",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
