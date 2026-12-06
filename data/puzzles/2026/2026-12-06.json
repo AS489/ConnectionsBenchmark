@@ -1,0 +1,47 @@
+{
+  "id": 1268,
+  "date": "2026-12-06",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "WRITTEN MESSAGE",
+      "level": null,
+      "members": [
+        "COMMUNICATION",
+        "DISPATCH",
+        "LETTER",
+        "MISSIVE"
+      ]
+    },
+    {
+      "name": "IDENTIFYING TRAIT",
+      "level": null,
+      "members": [
+        "CALLING CARD",
+        "HALLMARK",
+        "SIGNATURE",
+        "STAMP"
+      ]
+    },
+    {
+      "name": "PLACES TO GET THE TEA",
+      "level": null,
+      "members": [
+        "GRAPEVINE",
+        "TABLOID",
+        "TEAPOT",
+        "WATER COOLER"
+      ]
+    },
+    {
+      "name": "STREET ___",
+      "level": null,
+      "members": [
+        "ADDRESS",
+        "FIGHTER",
+        "LEGAL",
+        "SMARTS"
+      ]
+    }
+  ]
+}
