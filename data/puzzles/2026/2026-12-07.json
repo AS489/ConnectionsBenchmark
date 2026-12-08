@@ -1,0 +1,47 @@
+{
+  "id": 1269,
+  "date": "2026-12-07",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "RIFFLE (THROUGH)",
+      "level": null,
+      "members": [
+        "FLIP",
+        "LEAF",
+        "SKIM",
+        "THUMB"
+      ]
+    },
+    {
+      "name": "PARTS OF A MUSHROOM",
+      "level": null,
+      "members": [
+        "CAP",
+        "GILLS",
+        "SPORES",
+        "STEM"
+      ]
+    },
+    {
+      "name": "___ LIGHT",
+      "level": null,
+      "members": [
+        "BUD",
+        "PILOT",
+        "TRAFFIC",
+        "UV"
+      ]
+    },
+    {
+      "name": "BIG CATS MINUS FIRST LETTER",
+      "level": null,
+      "members": [
+        "ANTHER",
+        "IGER",
+        "ION",
+        "UMA"
+      ]
+    }
+  ]
+}
