@@ -1,0 +1,47 @@
+{
+  "id": 1270,
+  "date": "2026-12-08",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "EXTEND WITH EFFORT",
+      "level": null,
+      "members": [
+        "CRANE",
+        "REACH",
+        "STRAIN",
+        "STRETCH"
+      ]
+    },
+    {
+      "name": "THINGS WITH NUMBERED BUTTONS",
+      "level": null,
+      "members": [
+        "ATM",
+        "CALCULATOR",
+        "ELEVATOR",
+        "TELEPHONE"
+      ]
+    },
+    {
+      "name": "COFFEE-MAKING VERBS",
+      "level": null,
+      "members": [
+        "BREW",
+        "GRIND",
+        "MEASURE",
+        "POUR"
+      ]
+    },
+    {
+      "name": "STARTING WITH TABLEWARE",
+      "level": null,
+      "members": [
+        "CUPID",
+        "FORKLIFT",
+        "PLATEAU",
+        "SPOONERISM"
+      ]
+    }
+  ]
+}
