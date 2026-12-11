@@ -1,0 +1,47 @@
+{
+  "id": 1272,
+  "date": "2026-12-10",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "EXPRESSIONS OF AGREEMENT",
+      "level": null,
+      "members": [
+        "INDEED",
+        "NO DOUBT",
+        "SURE",
+        "TOTALLY"
+      ]
+    },
+    {
+      "name": "RECTANGULAR BLOCKS",
+      "level": null,
+      "members": [
+        "BRICK",
+        "MEATLOAF",
+        "SHOEBOX",
+        "TOASTER"
+      ]
+    },
+    {
+      "name": "BANDS WITH UNHEALTHY-SOUNDING NAMES",
+      "level": null,
+      "members": [
+        "GARBAGE",
+        "GERMS",
+        "POISON",
+        "RANCID"
+      ]
+    },
+    {
+      "name": "ENDING IN FRUITS",
+      "level": null,
+      "members": [
+        "DISAPPEAR",
+        "MINIFIG",
+        "PEPLUM",
+        "SUBLIME"
+      ]
+    }
+  ]
+}
