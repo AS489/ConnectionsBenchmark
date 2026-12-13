@@ -1,0 +1,47 @@
+{
+  "id": 1274,
+  "date": "2026-12-12",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "PERSONAL WELL-BEING",
+      "level": null,
+      "members": [
+        "BENEFIT",
+        "GOOD",
+        "INTEREST",
+        "SAKE"
+      ]
+    },
+    {
+      "name": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
+      "level": null,
+      "members": [
+        "GORILLA",
+        "HEDGEHOG",
+        "PLUMBER",
+        "TOMB RAIDER"
+      ]
+    },
+    {
+      "name": "LEFT, IN DIFFERENT CONTEXTS",
+      "level": null,
+      "members": [
+        "LEFT",
+        "PORT",
+        "SINISTER",
+        "WEST"
+      ]
+    },
+    {
+      "name": "ENDING IN PARTS OF THE FACE",
+      "level": null,
+      "members": [
+        "DIAGNOSE",
+        "HIGHBROW",
+        "URCHIN",
+        "VERMOUTH"
+      ]
+    }
+  ]
+}
