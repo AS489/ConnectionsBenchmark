@@ -1,0 +1,47 @@
+{
+  "id": 1275,
+  "date": "2026-12-13",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "\"BYE!\"",
+      "level": null,
+      "members": [
+        "CHEERIO",
+        "LATER",
+        "PEACE",
+        "TOODLES"
+      ]
+    },
+    {
+      "name": "FACADE",
+      "level": null,
+      "members": [
+        "COVER",
+        "DISGUISE",
+        "FRONT",
+        "SCREEN"
+      ]
+    },
+    {
+      "name": "THINGS WITH FOAMY TOPS",
+      "level": null,
+      "members": [
+        "BEER",
+        "BUBBLE BATH",
+        "CAPPUCCINO",
+        "WHITECAP"
+      ]
+    },
+    {
+      "name": "KINDS OF GOGGLES",
+      "level": null,
+      "members": [
+        "NIGHT VISION",
+        "SAFETY",
+        "SKI",
+        "SWIMMING"
+      ]
+    }
+  ]
+}
