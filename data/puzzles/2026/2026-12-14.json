@@ -1,0 +1,47 @@
+{
+  "id": 1276,
+  "date": "2026-12-14",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "KITCHEN GADGETS",
+      "level": null,
+      "members": [
+        "MANDOLINE",
+        "PARER",
+        "PESTLE",
+        "SIEVE"
+      ]
+    },
+    {
+      "name": "OLD-TIMEY EXPRESSIONS OF DISMISSAL",
+      "level": null,
+      "members": [
+        "BAH",
+        "HARRUMPH",
+        "POOH",
+        "PSHAW"
+      ]
+    },
+    {
+      "name": "THINGS BURNED FOR SCENT",
+      "level": null,
+      "members": [
+        "MYRRH",
+        "PALO SANTO",
+        "SAGE",
+        "SANDALWOOD"
+      ]
+    },
+    {
+      "name": "STARTING WITH SYNONYMS FOR FORTHRIGHT",
+      "level": null,
+      "members": [
+        "CANDIDE",
+        "DIRECTORY",
+        "FRANKINCENSE",
+        "PLAINTIFF"
+      ]
+    }
+  ]
+}
