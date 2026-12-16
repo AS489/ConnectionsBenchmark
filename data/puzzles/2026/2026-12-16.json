@@ -1,0 +1,47 @@
+{
+  "id": 1278,
+  "date": "2026-12-16",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "GROUP",
+      "level": null,
+      "members": [
+        "BAND",
+        "PARTY",
+        "SQUAD",
+        "TEAM"
+      ]
+    },
+    {
+      "name": "MAGAZINES",
+      "level": null,
+      "members": [
+        "ESQUIRE",
+        "TIME",
+        "VARIETY",
+        "WIRED"
+      ]
+    },
+    {
+      "name": "SUPER MARIO ___ GAMES",
+      "level": null,
+      "members": [
+        "BROS.",
+        "GALAXY",
+        "KART",
+        "WORLD"
+      ]
+    },
+    {
+      "name": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+      "level": null,
+      "members": [
+        "LESSONS",
+        "RESEEDS",
+        "TAPIRS",
+        "WAYNE'S"
+      ]
+    }
+  ]
+}
