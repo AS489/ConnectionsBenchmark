@@ -7323,5 +7323,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "puzzle_id": 1278,
+    "groups": [
+      {
+        "name": "GROUP",
+        "level": null,
+        "members": [
+          "BAND",
+          "PARTY",
+          "SQUAD",
+          "TEAM"
+        ]
+      },
+      {
+        "name": "MAGAZINES",
+        "level": null,
+        "members": [
+          "ESQUIRE",
+          "TIME",
+          "VARIETY",
+          "WIRED"
+        ]
+      },
+      {
+        "name": "SUPER MARIO ___ GAMES",
+        "level": null,
+        "members": [
+          "BROS.",
+          "GALAXY",
+          "KART",
+          "WORLD"
+        ]
+      },
+      {
+        "name": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+        "level": null,
+        "members": [
+          "LESSONS",
+          "RESEEDS",
+          "TAPIRS",
+          "WAYNE'S"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": true,
+        "groups_solved": 4,
+        "mistakes_used": 1,
+        "invalid_responses": 0,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": true,
+        "groups_solved": 4,
+        "mistakes_used": 3,
+        "invalid_responses": 6,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 6.0,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "SUPER MARIO ___ GAMES",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 4.5,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "MAGAZINES",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 3.5,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "GROUP",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 1.5,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
