@@ -7420,5 +7420,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "puzzle_id": 1279,
+    "groups": [
+      {
+        "name": "FAIL TO INCLUDE",
+        "level": null,
+        "members": [
+          "MISS",
+          "OMIT",
+          "OVERLOOK",
+          "SKIP"
+        ]
+      },
+      {
+        "name": "THINGS THAT MAKE A CLACKING SOUND",
+        "level": null,
+        "members": [
+          "KNITTING NEEDLES",
+          "MAHJONG TILES",
+          "TAP SHOES",
+          "TYPEWRITER"
+        ]
+      },
+      {
+        "name": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+        "level": null,
+        "members": [
+          "GREAT MINDS",
+          "JINX",
+          "SAME",
+          "TWINS"
+        ]
+      },
+      {
+        "name": "ENDING IN LIQUORS",
+        "level": null,
+        "members": [
+          "FRYE",
+          "HOPSCOTCH",
+          "REDRUM",
+          "VIRGIN"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 0,
+        "mistakes_used": 4,
+        "invalid_responses": 0,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 1,
+        "mistakes_used": 4,
+        "invalid_responses": 4,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "THINGS THAT MAKE A CLACKING SOUND",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "ENDING IN LIQUORS",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "FAIL TO INCLUDE",
+        "solved_by": 1,
+        "solve_rate": 0.5,
+        "mean_solve_turn": 1.0,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
