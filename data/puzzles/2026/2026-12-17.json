@@ -1,0 +1,47 @@
+{
+  "id": 1279,
+  "date": "2026-12-17",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "FAIL TO INCLUDE",
+      "level": null,
+      "members": [
+        "MISS",
+        "OMIT",
+        "OVERLOOK",
+        "SKIP"
+      ]
+    },
+    {
+      "name": "THINGS THAT MAKE A CLACKING SOUND",
+      "level": null,
+      "members": [
+        "KNITTING NEEDLES",
+        "MAHJONG TILES",
+        "TAP SHOES",
+        "TYPEWRITER"
+      ]
+    },
+    {
+      "name": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+      "level": null,
+      "members": [
+        "GREAT MINDS",
+        "JINX",
+        "SAME",
+        "TWINS"
+      ]
+    },
+    {
+      "name": "ENDING IN LIQUORS",
+      "level": null,
+      "members": [
+        "FRYE",
+        "HOPSCOTCH",
+        "REDRUM",
+        "VIRGIN"
+      ]
+    }
+  ]
+}
