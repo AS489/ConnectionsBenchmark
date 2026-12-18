@@ -1,0 +1,47 @@
+{
+  "id": 1280,
+  "date": "2026-12-18",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "RELATING TO SOUND",
+      "level": null,
+      "members": [
+        "ACOUSTIC",
+        "AUDIO",
+        "PHONIC",
+        "SONIC"
+      ]
+    },
+    {
+      "name": "GYMNASTICS APPARATUS",
+      "level": null,
+      "members": [
+        "BARS",
+        "BEAM",
+        "HORSE",
+        "RINGS"
+      ]
+    },
+    {
+      "name": "PARTS OF A TAILCOAT",
+      "level": null,
+      "members": [
+        "COLLAR",
+        "CUFFS",
+        "LAPELS",
+        "TAILS"
+      ]
+    },
+    {
+      "name": "BRASS ___",
+      "level": null,
+      "members": [
+        "BAND",
+        "KNUCKLES",
+        "MONKEY",
+        "TACKS"
+      ]
+    }
+  ]
+}
