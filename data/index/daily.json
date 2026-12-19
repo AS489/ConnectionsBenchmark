@@ -7614,5 +7614,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "puzzle_id": 1281,
+    "groups": [
+      {
+        "name": "OPEN PUBLIC SPACES",
+        "level": null,
+        "members": [
+          "COMMON",
+          "GREEN",
+          "QUAD",
+          "SQUARE"
+        ]
+      },
+      {
+        "name": "SOCIAL MEDIA PIC ADD-ONS",
+        "level": null,
+        "members": [
+          "CAPTION",
+          "FILTER",
+          "STICKER",
+          "TAG"
+        ]
+      },
+      {
+        "name": "RUMMAGE (AROUND)",
+        "level": null,
+        "members": [
+          "FERRET",
+          "FISH",
+          "FUMBLE",
+          "ROOT"
+        ]
+      },
+      {
+        "name": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+        "level": null,
+        "members": [
+          "AQUARIUM",
+          "ARIEL",
+          "CANCEL",
+          "LEG"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 0,
+        "mistakes_used": 4,
+        "invalid_responses": 1,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 1,
+        "mistakes_used": 4,
+        "invalid_responses": 4,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "OPEN PUBLIC SPACES",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "RUMMAGE (AROUND)",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "SOCIAL MEDIA PIC ADD-ONS",
+        "solved_by": 1,
+        "solve_rate": 0.5,
+        "mean_solve_turn": 3.0,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
