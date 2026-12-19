@@ -1,0 +1,47 @@
+{
+  "id": 1281,
+  "date": "2026-12-19",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "OPEN PUBLIC SPACES",
+      "level": null,
+      "members": [
+        "COMMON",
+        "GREEN",
+        "QUAD",
+        "SQUARE"
+      ]
+    },
+    {
+      "name": "SOCIAL MEDIA PIC ADD-ONS",
+      "level": null,
+      "members": [
+        "CAPTION",
+        "FILTER",
+        "STICKER",
+        "TAG"
+      ]
+    },
+    {
+      "name": "RUMMAGE (AROUND)",
+      "level": null,
+      "members": [
+        "FERRET",
+        "FISH",
+        "FUMBLE",
+        "ROOT"
+      ]
+    },
+    {
+      "name": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+      "level": null,
+      "members": [
+        "AQUARIUM",
+        "ARIEL",
+        "CANCEL",
+        "LEG"
+      ]
+    }
+  ]
+}
