@@ -1,0 +1,47 @@
+{
+  "id": 1282,
+  "date": "2026-12-20",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "BALLPARK AREAS",
+      "level": null,
+      "members": [
+        "BLEACHERS",
+        "BULLPEN",
+        "DUGOUT",
+        "MOUND"
+      ]
+    },
+    {
+      "name": "LIP MAKEUP FORMATS",
+      "level": null,
+      "members": [
+        "CRAYON",
+        "GLOSS",
+        "LINER",
+        "STAIN"
+      ]
+    },
+    {
+      "name": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+      "level": null,
+      "members": [
+        "ANGEL",
+        "CLIPPER",
+        "KING",
+        "RAM"
+      ]
+    },
+    {
+      "name": "STARTING WITH MINOR IMPERFECTIONS",
+      "level": null,
+      "members": [
+        "CHIPMUNK",
+        "DENTIST",
+        "DINGHY",
+        "NICKEL"
+      ]
+    }
+  ]
+}
