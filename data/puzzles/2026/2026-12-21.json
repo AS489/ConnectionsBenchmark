@@ -1,0 +1,47 @@
+{
+  "id": 1283,
+  "date": "2026-12-21",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "INFORMAL WORDS FOR FOOD",
+      "level": null,
+      "members": [
+        "CHOW",
+        "EATS",
+        "GRUB",
+        "NOSH"
+      ]
+    },
+    {
+      "name": "PARTS OF A VIOLIN",
+      "level": null,
+      "members": [
+        "BRIDGE",
+        "NECK",
+        "PEGS",
+        "STRINGS"
+      ]
+    },
+    {
+      "name": "GYMNASTICS JUMPS",
+      "level": null,
+      "members": [
+        "PIKE",
+        "SPLIT",
+        "STRADDLE",
+        "TUCK"
+      ]
+    },
+    {
+      "name": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+      "level": null,
+      "members": [
+        "FOX",
+        "PIGEON",
+        "RABBIT",
+        "WORM"
+      ]
+    }
+  ]
+}
