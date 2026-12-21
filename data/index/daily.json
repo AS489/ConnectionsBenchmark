@@ -7808,5 +7808,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "puzzle_id": 1283,
+    "groups": [
+      {
+        "name": "INFORMAL WORDS FOR FOOD",
+        "level": null,
+        "members": [
+          "CHOW",
+          "EATS",
+          "GRUB",
+          "NOSH"
+        ]
+      },
+      {
+        "name": "PARTS OF A VIOLIN",
+        "level": null,
+        "members": [
+          "BRIDGE",
+          "NECK",
+          "PEGS",
+          "STRINGS"
+        ]
+      },
+      {
+        "name": "GYMNASTICS JUMPS",
+        "level": null,
+        "members": [
+          "PIKE",
+          "SPLIT",
+          "STRADDLE",
+          "TUCK"
+        ]
+      },
+      {
+        "name": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+        "level": null,
+        "members": [
+          "FOX",
+          "PIGEON",
+          "RABBIT",
+          "WORM"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": true,
+        "groups_solved": 4,
+        "mistakes_used": 1,
+        "invalid_responses": 0,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 2,
+        "mistakes_used": 4,
+        "invalid_responses": 8,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "GYMNASTICS JUMPS",
+        "solved_by": 1,
+        "solve_rate": 0.5,
+        "mean_solve_turn": 4.0,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "PARTS OF A VIOLIN",
+        "solved_by": 1,
+        "solve_rate": 0.5,
+        "mean_solve_turn": 2.0,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 3.5,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "INFORMAL WORDS FOR FOOD",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 1.0,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
