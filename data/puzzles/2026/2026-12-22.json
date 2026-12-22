@@ -1,0 +1,47 @@
+{
+  "id": 1284,
+  "date": "2026-12-22",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "DEAL WITH",
+      "level": null,
+      "members": [
+        "ADDRESS",
+        "FIELD",
+        "HANDLE",
+        "TACKLE"
+      ]
+    },
+    {
+      "name": "BOXING PUNCHES",
+      "level": null,
+      "members": [
+        "CROSS",
+        "HOOK",
+        "JAB",
+        "UPPERCUT"
+      ]
+    },
+    {
+      "name": "INTERFACE CONTROLS",
+      "level": null,
+      "members": [
+        "BUTTON",
+        "KNOB",
+        "SLIDER",
+        "SWITCH"
+      ]
+    },
+    {
+      "name": "___SHOT",
+      "level": null,
+      "members": [
+        "HOT",
+        "MOON",
+        "RIM",
+        "SNAP"
+      ]
+    }
+  ]
+}
