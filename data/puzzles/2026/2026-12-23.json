@@ -1,0 +1,47 @@
+{
+  "id": 1285,
+  "date": "2026-12-23",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "PIECE OF MUSIC",
+      "level": null,
+      "members": [
+        "CUT",
+        "NUMBER",
+        "SONG",
+        "TRACK"
+      ]
+    },
+    {
+      "name": "ASIAN CURRENCIES",
+      "level": null,
+      "members": [
+        "DONG",
+        "WON",
+        "YEN",
+        "YUAN"
+      ]
+    },
+    {
+      "name": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+      "level": null,
+      "members": [
+        "HAN",
+        "INDIANA",
+        "JACK",
+        "RICK"
+      ]
+    },
+    {
+      "name": "STARTS OF CITRUS FRUITS",
+      "level": null,
+      "members": [
+        "CLEMENT",
+        "GRAPE",
+        "ORANG",
+        "TANG"
+      ]
+    }
+  ]
+}
