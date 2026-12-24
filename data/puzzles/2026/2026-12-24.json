@@ -1,0 +1,47 @@
+{
+  "id": 1286,
+  "date": "2026-12-24",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "STRETCH OF TIME",
+      "level": null,
+      "members": [
+        "CHAPTER",
+        "PERIOD",
+        "PHASE",
+        "STAGE"
+      ]
+    },
+    {
+      "name": "THINGS CALCULATED IN GEOMETRY",
+      "level": null,
+      "members": [
+        "ANGLE",
+        "AREA",
+        "LENGTH",
+        "VOLUME"
+      ]
+    },
+    {
+      "name": "BREADMAKING VERBS",
+      "level": null,
+      "members": [
+        "BAKE",
+        "KNEAD",
+        "PROOF",
+        "SCORE"
+      ]
+    },
+    {
+      "name": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+      "level": null,
+      "members": [
+        "CLOCKWISE",
+        "INSPIRATIONAL",
+        "MASSAGE",
+        "ULTRASOUND"
+      ]
+    }
+  ]
+}
