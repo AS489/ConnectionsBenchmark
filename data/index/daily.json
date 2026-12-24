@@ -8090,5 +8090,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "puzzle_id": 1286,
+    "groups": [
+      {
+        "name": "STRETCH OF TIME",
+        "level": null,
+        "members": [
+          "CHAPTER",
+          "PERIOD",
+          "PHASE",
+          "STAGE"
+        ]
+      },
+      {
+        "name": "THINGS CALCULATED IN GEOMETRY",
+        "level": null,
+        "members": [
+          "ANGLE",
+          "AREA",
+          "LENGTH",
+          "VOLUME"
+        ]
+      },
+      {
+        "name": "BREADMAKING VERBS",
+        "level": null,
+        "members": [
+          "BAKE",
+          "KNEAD",
+          "PROOF",
+          "SCORE"
+        ]
+      },
+      {
+        "name": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+        "level": null,
+        "members": [
+          "CLOCKWISE",
+          "INSPIRATIONAL",
+          "MASSAGE",
+          "ULTRASOUND"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 1,
+        "mistakes_used": 4,
+        "invalid_responses": 1,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 1,
+        "mistakes_used": 4,
+        "invalid_responses": 9,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "STRETCH OF TIME",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "BREADMAKING VERBS",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "THINGS CALCULATED IN GEOMETRY",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 2.0,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
