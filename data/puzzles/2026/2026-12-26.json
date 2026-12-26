@@ -1,0 +1,47 @@
+{
+  "id": 1288,
+  "date": "2026-12-26",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "NEGATIVE PREFIXES",
+      "level": null,
+      "members": [
+        "ANTI",
+        "DIS",
+        "NON",
+        "UN"
+      ]
+    },
+    {
+      "name": "MOVE UP AND DOWN",
+      "level": null,
+      "members": [
+        "BOB",
+        "BOP",
+        "BOUNCE",
+        "NOD"
+      ]
+    },
+    {
+      "name": "KINDS OF JEANS",
+      "level": null,
+      "members": [
+        "BLUE",
+        "BOYFRIEND",
+        "MOM",
+        "SKINNY"
+      ]
+    },
+    {
+      "name": "UNIT OF A POTATO-BASED SNACK",
+      "level": null,
+      "members": [
+        "CHIP",
+        "FRY",
+        "SKIN",
+        "TOT"
+      ]
+    }
+  ]
+}
