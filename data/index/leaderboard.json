@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "window_days": 30,
   "variants": [
     "v1"
@@ -702,13 +702,13 @@
         ]
       },
       "free__nemotron-3-5-lightning": {
-        "runs": 67,
+        "runs": 68,
         "win_rate": {
-          "n": 67,
+          "n": 68,
           "successes": 18,
-          "rate": 0.26865671641791045,
-          "ci_low": 0.177222,
-          "ci_high": 0.385181
+          "rate": 0.2647058823529412,
+          "ci_low": 0.174497,
+          "ci_high": 0.380077
         },
         "trailing_30d_win_rate": {
           "n": 17,
@@ -718,15 +718,15 @@
           "ci_high": 0.472618
         },
         "first_guess_rate": {
-          "n": 67,
-          "successes": 34,
-          "rate": 0.5074626865671642,
-          "ci_low": 0.390638,
-          "ci_high": 0.623478
+          "n": 68,
+          "successes": 35,
+          "rate": 0.5147058823529411,
+          "ci_low": 0.398348,
+          "ci_high": 0.629492
         },
-        "mean_groups_solved": 1.835820895522388,
-        "mean_mistakes": 3.1044776119402986,
-        "mean_invalid_responses": 0.47761194029850745,
+        "mean_groups_solved": 1.838235294117647,
+        "mean_mistakes": 3.1176470588235294,
+        "mean_invalid_responses": 0.5,
         "total_cost_usd": 0.0,
         "cost_per_puzzle_usd": 0.0,
         "cost_per_win_usd": 0.0,
@@ -1065,6 +1065,11 @@
             "date": "2026-12-25",
             "solved": false,
             "groups_solved": 0
+          },
+          {
+            "date": "2026-12-26",
+            "solved": false,
+            "groups_solved": 2
           }
         ],
         "resolved_models": [
@@ -1072,13 +1077,13 @@
         ]
       },
       "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
-        "runs": 53,
+        "runs": 54,
         "win_rate": {
-          "n": 53,
+          "n": 54,
           "successes": 8,
-          "rate": 0.1509433962264151,
-          "ci_low": 0.078524,
-          "ci_high": 0.270542
+          "rate": 0.14814814814814814,
+          "ci_low": 0.077031,
+          "ci_high": 0.266001
         },
         "trailing_30d_win_rate": {
           "n": 16,
@@ -1088,15 +1093,15 @@
           "ci_high": 0.360228
         },
         "first_guess_rate": {
-          "n": 53,
+          "n": 54,
           "successes": 22,
-          "rate": 0.41509433962264153,
-          "ci_low": 0.292609,
-          "ci_high": 0.549056
+          "rate": 0.4074074074074074,
+          "ci_low": 0.286782,
+          "ci_high": 0.540332
         },
-        "mean_groups_solved": 1.2452830188679245,
-        "mean_mistakes": 3.452830188679245,
-        "mean_invalid_responses": 4.735849056603773,
+        "mean_groups_solved": 1.2592592592592593,
+        "mean_mistakes": 3.462962962962963,
+        "mean_invalid_responses": 4.722222222222222,
         "total_cost_usd": 0.0,
         "cost_per_puzzle_usd": 0.0,
         "cost_per_win_usd": 0.0,
@@ -1365,6 +1370,11 @@
             "date": "2026-12-25",
             "solved": false,
             "groups_solved": 0
+          },
+          {
+            "date": "2026-12-26",
+            "solved": false,
+            "groups_solved": 2
           }
         ],
         "resolved_models": [
@@ -2215,13 +2225,13 @@
       ]
     },
     "free__nemotron-3-5-lightning": {
-      "runs": 67,
+      "runs": 68,
       "win_rate": {
-        "n": 67,
+        "n": 68,
         "successes": 18,
-        "rate": 0.26865671641791045,
-        "ci_low": 0.177222,
-        "ci_high": 0.385181
+        "rate": 0.2647058823529412,
+        "ci_low": 0.174497,
+        "ci_high": 0.380077
       },
       "trailing_30d_win_rate": {
         "n": 17,
@@ -2231,15 +2241,15 @@
         "ci_high": 0.472618
       },
       "first_guess_rate": {
-        "n": 67,
-        "successes": 34,
-        "rate": 0.5074626865671642,
-        "ci_low": 0.390638,
-        "ci_high": 0.623478
+        "n": 68,
+        "successes": 35,
+        "rate": 0.5147058823529411,
+        "ci_low": 0.398348,
+        "ci_high": 0.629492
       },
-      "mean_groups_solved": 1.835820895522388,
-      "mean_mistakes": 3.1044776119402986,
-      "mean_invalid_responses": 0.47761194029850745,
+      "mean_groups_solved": 1.838235294117647,
+      "mean_mistakes": 3.1176470588235294,
+      "mean_invalid_responses": 0.5,
       "total_cost_usd": 0.0,
       "cost_per_puzzle_usd": 0.0,
       "cost_per_win_usd": 0.0,
@@ -2578,6 +2588,11 @@
           "date": "2026-12-25",
           "solved": false,
           "groups_solved": 0
+        },
+        {
+          "date": "2026-12-26",
+          "solved": false,
+          "groups_solved": 2
         }
       ],
       "resolved_models": [
@@ -2585,13 +2600,13 @@
       ]
     },
     "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
-      "runs": 53,
+      "runs": 54,
       "win_rate": {
-        "n": 53,
+        "n": 54,
         "successes": 8,
-        "rate": 0.1509433962264151,
-        "ci_low": 0.078524,
-        "ci_high": 0.270542
+        "rate": 0.14814814814814814,
+        "ci_low": 0.077031,
+        "ci_high": 0.266001
       },
       "trailing_30d_win_rate": {
         "n": 16,
@@ -2601,15 +2616,15 @@
         "ci_high": 0.360228
       },
       "first_guess_rate": {
-        "n": 53,
+        "n": 54,
         "successes": 22,
-        "rate": 0.41509433962264153,
-        "ci_low": 0.292609,
-        "ci_high": 0.549056
+        "rate": 0.4074074074074074,
+        "ci_low": 0.286782,
+        "ci_high": 0.540332
       },
-      "mean_groups_solved": 1.2452830188679245,
-      "mean_mistakes": 3.452830188679245,
-      "mean_invalid_responses": 4.735849056603773,
+      "mean_groups_solved": 1.2592592592592593,
+      "mean_mistakes": 3.462962962962963,
+      "mean_invalid_responses": 4.722222222222222,
       "total_cost_usd": 0.0,
       "cost_per_puzzle_usd": 0.0,
       "cost_per_win_usd": 0.0,
@@ -2878,6 +2893,11 @@
           "date": "2026-12-25",
           "solved": false,
           "groups_solved": 0
+        },
+        {
+          "date": "2026-12-26",
+          "solved": false,
+          "groups_solved": 2
         }
       ],
       "resolved_models": [
@@ -4625,6 +4645,31 @@
     },
     {
       "date": "2026-12-25",
+      "model": "free__space-bunny-alpha",
+      "error": "HTTP 404: stealth/space-bunny-alpha is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "date": "2026-12-26",
+      "model": "free__dots-3-note-preview",
+      "error": "HTTP 404: dots-studio/dots-3-note-preview:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "date": "2026-12-26",
+      "model": "free__laguna-s-2-1",
+      "error": "HTTP 404: poolside/laguna-s-2.1:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "date": "2026-12-26",
+      "model": "free__ling-3-0-flash-sante",
+      "error": "HTTP 404: inclusionai/ling-3.0-flash-sante:free is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
+    },
+    {
+      "date": "2026-12-26",
+      "model": "free__nemotron-3-super-120b-a12b",
+      "error": "HTTP 404: This model is unavailable for free. The paid version is available now - use this slug instead: nvidia/nemotron-3-super-120b-a12b"
+    },
+    {
+      "date": "2026-12-26",
       "model": "free__space-bunny-alpha",
       "error": "HTTP 404: stealth/space-bunny-alpha is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models"
     }
