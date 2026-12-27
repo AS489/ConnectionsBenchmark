@@ -1,0 +1,47 @@
+{
+  "id": 1289,
+  "date": "2026-12-27",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "TOUGH SITUATION",
+      "level": null,
+      "members": [
+        "FIX",
+        "JAM",
+        "PICKLE",
+        "SCRAPE"
+      ]
+    },
+    {
+      "name": "SEEN AROUND A FIREPLACE",
+      "level": null,
+      "members": [
+        "GRATE",
+        "LOG",
+        "POKER",
+        "SCREEN"
+      ]
+    },
+    {
+      "name": "THINGS A DJ MIGHT DO",
+      "level": null,
+      "members": [
+        "LOOP",
+        "MIX",
+        "SAMPLE",
+        "SCRATCH"
+      ]
+    },
+    {
+      "name": "ENDING IN BINDING MATERIALS",
+      "level": null,
+      "members": [
+        "AMICABLE",
+        "EUROPE",
+        "HAYWIRE",
+        "RECORD"
+      ]
+    }
+  ]
+}
