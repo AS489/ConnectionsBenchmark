@@ -8478,5 +8478,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "puzzle_id": 1291,
+    "groups": [
+      {
+        "name": "FRUITS",
+        "level": null,
+        "members": [
+          "CHERRY",
+          "GRAPE",
+          "ORANGE",
+          "PLUM"
+        ]
+      },
+      {
+        "name": "THINGS PASSED DOWN THROUGH GENERATIONS",
+        "level": null,
+        "members": [
+          "GENE",
+          "HEIRLOOM",
+          "SURNAME",
+          "TRADITION"
+        ]
+      },
+      {
+        "name": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+        "level": null,
+        "members": [
+          "BIRDMAN",
+          "GRAVITY",
+          "PARASITE",
+          "ROMA"
+        ]
+      },
+      {
+        "name": "STARTING WITH COMPLAINING WORDS",
+        "level": null,
+        "members": [
+          "BEEFSTEAK",
+          "CARPET",
+          "MOANA",
+          "OBJECTIVITY"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 1,
+        "mistakes_used": 4,
+        "invalid_responses": 1,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 2,
+        "mistakes_used": 4,
+        "invalid_responses": 9,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "STARTING WITH COMPLAINING WORDS",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "THINGS PASSED DOWN THROUGH GENERATIONS",
+        "solved_by": 1,
+        "solve_rate": 0.5,
+        "mean_solve_turn": 1.0,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "FRUITS",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 2.0,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
