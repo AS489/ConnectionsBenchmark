@@ -8575,5 +8575,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "puzzle_id": 1292,
+    "groups": [
+      {
+        "name": "WITHOUT",
+        "level": null,
+        "members": [
+          "LACKING",
+          "MINUS",
+          "OUT OF",
+          "SANS"
+        ]
+      },
+      {
+        "name": "VERY FAST",
+        "level": null,
+        "members": [
+          "FURIOUS",
+          "LIGHTNING",
+          "METEORIC",
+          "SUPERSONIC"
+        ]
+      },
+      {
+        "name": "ISLE OF ___",
+        "level": null,
+        "members": [
+          "DOGS",
+          "MAN",
+          "SKYE",
+          "WIGHT"
+        ]
+      },
+      {
+        "name": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+        "level": null,
+        "members": [
+          "DOUGH",
+          "PHILLY",
+          "TIGRIS",
+          "YOU"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 2,
+        "mistakes_used": 4,
+        "invalid_responses": 2,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 2,
+        "mistakes_used": 4,
+        "invalid_responses": 7,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "ISLE OF ___",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "WITHOUT",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 2.5,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "VERY FAST",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 1.0,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
