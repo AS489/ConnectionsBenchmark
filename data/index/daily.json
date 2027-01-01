@@ -8769,5 +8769,102 @@
         "difficulty_rank": 3
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "puzzle_id": 1294,
+    "groups": [
+      {
+        "name": "INVIGORATING ADJECTIVES",
+        "level": null,
+        "members": [
+          "BRIGHT",
+          "CLEAN",
+          "CRISP",
+          "FRESH"
+        ]
+      },
+      {
+        "name": "PARTS OF A MAP",
+        "level": null,
+        "members": [
+          "COMPASS",
+          "INSET",
+          "LEGEND",
+          "SCALE"
+        ]
+      },
+      {
+        "name": "BUTTONS ON A STOPWATCH",
+        "level": null,
+        "members": [
+          "LAP",
+          "RESET",
+          "START",
+          "STOP"
+        ]
+      },
+      {
+        "name": "ANAGRAMS",
+        "level": null,
+        "members": [
+          "LEAST",
+          "SLATE",
+          "STEAL",
+          "TALES"
+        ]
+      }
+    ],
+    "levels": null,
+    "results": {
+      "free__nemotron-3-5-lightning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 2,
+        "mistakes_used": 4,
+        "invalid_responses": 0,
+        "backfill": false,
+        "cost_usd": 0.0
+      },
+      "free__nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "variant": "v1",
+        "solved": false,
+        "groups_solved": 2,
+        "mistakes_used": 4,
+        "invalid_responses": 5,
+        "backfill": false,
+        "cost_usd": 0.0
+      }
+    },
+    "empirical_difficulty": [
+      {
+        "group": "PARTS OF A MAP",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 0
+      },
+      {
+        "group": "ANAGRAMS",
+        "solved_by": 0,
+        "solve_rate": 0.0,
+        "mean_solve_turn": null,
+        "difficulty_rank": 1
+      },
+      {
+        "group": "BUTTONS ON A STOPWATCH",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 3.0,
+        "difficulty_rank": 2
+      },
+      {
+        "group": "INVIGORATING ADJECTIVES",
+        "solved_by": 2,
+        "solve_rate": 1.0,
+        "mean_solve_turn": 1.5,
+        "difficulty_rank": 3
+      }
+    ]
   }
 ]
