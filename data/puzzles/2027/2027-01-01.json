@@ -1,0 +1,47 @@
+{
+  "id": 1294,
+  "date": "2027-01-01",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "INVIGORATING ADJECTIVES",
+      "level": null,
+      "members": [
+        "BRIGHT",
+        "CLEAN",
+        "CRISP",
+        "FRESH"
+      ]
+    },
+    {
+      "name": "PARTS OF A MAP",
+      "level": null,
+      "members": [
+        "COMPASS",
+        "INSET",
+        "LEGEND",
+        "SCALE"
+      ]
+    },
+    {
+      "name": "BUTTONS ON A STOPWATCH",
+      "level": null,
+      "members": [
+        "LAP",
+        "RESET",
+        "START",
+        "STOP"
+      ]
+    },
+    {
+      "name": "ANAGRAMS",
+      "level": null,
+      "members": [
+        "LEAST",
+        "SLATE",
+        "STEAL",
+        "TALES"
+      ]
+    }
+  ]
+}
