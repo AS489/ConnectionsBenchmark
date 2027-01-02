@@ -1,0 +1,47 @@
+{
+  "id": 1295,
+  "date": "2027-01-02",
+  "source": "eyefyre",
+  "groups": [
+    {
+      "name": "FLUB",
+      "level": null,
+      "members": [
+        "BLOW",
+        "BOBBLE",
+        "BUMBLE",
+        "MUFF"
+      ]
+    },
+    {
+      "name": "KINDS OF JARS",
+      "level": null,
+      "members": [
+        "COOKIE",
+        "MASON",
+        "SWEAR",
+        "TIP"
+      ]
+    },
+    {
+      "name": "WOODWORKING TRADES",
+      "level": null,
+      "members": [
+        "CARPENTER",
+        "COOPER",
+        "JOINER",
+        "LUTHIER"
+      ]
+    },
+    {
+      "name": "___MOON GETAWAYS",
+      "level": null,
+      "members": [
+        "BABY",
+        "BUDDY",
+        "HONEY",
+        "MINI"
+      ]
+    }
+  ]
+}
